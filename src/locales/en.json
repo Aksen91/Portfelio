@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi ! I'm",
+    "description": "I automate infrastructure, orchestrate containers, and build CI/CD pipelines. Or you could call me a DevOps Engineer.",
+    "contactMe": "CONTACT ME",
+    "seeMyWork": "SEE MY WORK"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "DevOps Engineer specializing in infrastructure automation, CI/CD, and cloud technologies",
+    "paragraph1": "I'm a DevOps Engineer with over 10 years of experience in IT infrastructure management, system administration, and cloud technologies. Currently working at Ameriabank CJSC, where I design and implement CI/CD pipelines, manage Kubernetes clusters, and automate infrastructure provisioning to ensure high availability and scalability of critical banking systems.",
+    "paragraph2": "My expertise spans the entire DevOps lifecycle - from infrastructure as code and containerization to monitoring, alerting, and incident response. I specialize in building robust, scalable, and secure infrastructure solutions that enable rapid software delivery while maintaining system reliability.",
+    "paragraph3": "I'm passionate about automation, Infrastructure as Code (IaC), and implementing best practices for DevOps workflows. My technical skills include Kubernetes orchestration, Docker containerization, Azure DevOps pipelines, Linux/Windows administration, and comprehensive monitoring solutions using Zabbix and modern observability tools.",
+    "education": "Education",
+    "masters": "Master's Degree - Information Technology",
+    "mastersSchool": "National Polytechnic University of Armenia (2016-2018)",
+    "bachelors": "Bachelor's Degree - Electronic Technology",
+    "bachelorsSchool": "State University of Goris (2008-2012)",
+    "yearsIT": "Years in IT",
+    "yearsDevOps": "Years DevOps",
+    "serversManaged": "Servers Managed"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Technologies and tools I work with"
+  },
+  "projects": {
+    "title": "My Work & Projects",
+    "subtitle": "Infrastructure, automation, and DevOps solutions I've implemented",
+    "documentation": "Documentation",
+    "viewDetails": "View Details"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "I'm always open to discussing new projects and opportunities",
+    "letsConnect": "Let's Connect",
+    "description": "Whether you have a project in mind, want to collaborate, or just want to say hello, I'd love to hear from you!",
+    "yourName": "Your Name",
+    "yourEmail": "Your Email",
+    "yourMessage": "Your Message",
+    "sendMessage": "Send Message",
+    "thankYou": "Thank you for your message! I will get back to you soon."
+  }
+}
+

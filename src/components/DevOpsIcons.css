@@ -1,0 +1,155 @@
+.devops-icons-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.devops-icons-container * {
+  pointer-events: auto;
+}
+
+.devops-icon {
+  position: absolute;
+  font-size: 2.5rem;
+  opacity: 0.12;
+  animation: float 8s ease-in-out infinite;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.devops-icon:hover {
+  opacity: 0.2;
+  transform: scale(1.15);
+}
+
+.devops-icon-emoji {
+  display: block;
+  font-size: 3rem;
+  filter: grayscale(100%) opacity(0.7);
+  transition: filter 0.3s ease;
+}
+
+.devops-icon:hover .devops-icon-emoji {
+  filter: grayscale(70%) opacity(0.9);
+}
+
+.devops-icon-name {
+  display: none;
+}
+
+/* Random positions for icons */
+.devops-icon:nth-child(1) {
+  top: 10%;
+  left: 10%;
+  animation-duration: 8s;
+}
+
+.devops-icon:nth-child(2) {
+  top: 20%;
+  right: 15%;
+  animation-duration: 7s;
+}
+
+.devops-icon:nth-child(3) {
+  bottom: 30%;
+  left: 20%;
+  animation-duration: 9s;
+}
+
+.devops-icon:nth-child(4) {
+  top: 50%;
+  right: 10%;
+  animation-duration: 6s;
+}
+
+.devops-icon:nth-child(5) {
+  bottom: 20%;
+  left: 15%;
+  animation-duration: 8.5s;
+}
+
+.devops-icon:nth-child(6) {
+  top: 30%;
+  right: 25%;
+  animation-duration: 7.5s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-15px) rotate(3deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(-3deg);
+  }
+  75% {
+    transform: translateY(-12px) rotate(2deg);
+  }
+}
+
+/* For Hero section */
+.hero-left .devops-icons-container {
+  z-index: 0;
+}
+
+.hero-left .devops-icon {
+  opacity: 0.1;
+  color: white;
+  pointer-events: auto;
+}
+
+.hero-left .devops-icon:hover {
+  opacity: 0.2;
+}
+
+.hero-left .devops-icon-emoji {
+  filter: grayscale(100%) opacity(0.6);
+}
+
+/* For other sections */
+.skills .devops-icons-container,
+.projects .devops-icons-container,
+.about .devops-icons-container {
+  z-index: 0;
+}
+
+.skills .devops-icon,
+.projects .devops-icon,
+.about .devops-icon {
+  opacity: 0.08;
+  pointer-events: auto;
+}
+
+.skills .devops-icon:hover,
+.projects .devops-icon:hover,
+.about .devops-icon:hover {
+  opacity: 0.15;
+}
+
+.skills .devops-icon-emoji,
+.projects .devops-icon-emoji,
+.about .devops-icon-emoji {
+  filter: grayscale(100%) opacity(0.5);
+}
+
+@media (max-width: 768px) {
+  .devops-icon {
+    font-size: 1.5rem;
+  }
+  
+  .devops-icon-emoji {
+    font-size: 2rem;
+  }
+  
+  .devops-icon-name {
+    display: none;
+  }
+}
+
